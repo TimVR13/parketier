@@ -1,0 +1,1 @@
+import{t as e}from"./lead.CVZX_u2E.js";var t=document.getElementById(`zamer-form`);e(t,document.getElementById(`zamer-status`),t.dataset.phone,()=>({source:`zamer`}));
