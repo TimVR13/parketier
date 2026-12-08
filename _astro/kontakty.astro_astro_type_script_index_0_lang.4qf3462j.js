@@ -1,0 +1,1 @@
+import{t as e}from"./lead.CVZX_u2E.js";var t=document.getElementById(`contact-form`);e(t,document.getElementById(`contact-status`),t.dataset.phone,()=>({source:`kontakty`}));
